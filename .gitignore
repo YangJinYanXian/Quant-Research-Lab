@@ -1,0 +1,27 @@
+# Data Directories (Large files)
+data/raw/
+data/processed/
+data/factors/
+data/reports/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Environments
+.env
+.venv/
+env/
+venv/
+
+# Cline
+.clinerules/
